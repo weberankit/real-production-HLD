@@ -170,4 +170,4 @@ Message routing	Custom application logic	Exchanges, bindings, and routing keys
 Flow control	Custom worker/task logic	Consumer prefetch
 
 
-The key difference is who manages message distribution and delivery. Both designs are push-based, but Solution C implements the dispatcher ourselves, while Solution D delegates message delivery to RabbitMQ.
+
